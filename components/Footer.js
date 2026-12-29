@@ -1,4 +1,4 @@
-// Ye file profile naam aur social links ke saath footer dikhati hai.
+// Displays the profile name and social links in the footer.
 import { profile } from "@/data/profile";
 
 export default function Footer() {

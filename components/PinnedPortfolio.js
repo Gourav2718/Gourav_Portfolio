@@ -1,17 +1,18 @@
-// Ye controller scroll ko ek-ek pinned stage transition me badalta hai.
+// Controls transitions between pinned stages as the user scrolls.
 "use client";
 
 import { useEffect, useRef, useState } from "react";
 import PixelName from "@/components/PixelName";
 import About from "@/components/About";
+import Experience from "@/components/Experience";
 import Skills from "@/components/Skills";
 import Projects from "@/components/Projects";
 import Contact from "@/components/Contact";
 import GitCommitBackground from "@/components/GitCommitBackground";
-import { navigateToStage } from "@/lib/stageNavigation";
+import { navigateToStage, stageIds } from "@/lib/stageNavigation";
 
-const stages = [PixelName, About, Skills, Projects, Contact];
-const stageNames = ["Home", "About", "Skills", "Projects", "Contact"];
+const stages = [PixelName, About, Experience, Skills, Projects, Contact];
+const stageNames = ["Home", "About", "Experience", "Skills", "Projects", "Contact"];
 const exitDuration = 300;
 const blankDuration = 100;
 const enterDuration = 400;
@@ -43,7 +44,7 @@ export default function PinnedPortfolio() {
     const requestStage = (requested) => {
       const next = Math.max(0, Math.min(stages.length - 1, requested));
       targetRef.current = next;
-      if (next === 3) window.dispatchEvent(new Event("portfolio-projects-to-start"));
+      if (stageIds[next] === "projects") window.dispatchEvent(new Event("portfolio-projects-to-start"));
       scrollToStage(next);
       if (next === stageRef.current && phaseRef.current === "visible") return;
       if (phaseRef.current === "exiting" || phaseRef.current === "gap") return;
@@ -78,9 +79,7 @@ export default function PinnedPortfolio() {
     const onWheel = (event) => {
       if (event.target.closest?.(".palette-backdrop, .chat-panel")) return;
       if (Math.abs(event.deltaY) < 12) return;
-      const aboutCard = event.target.closest?.(".about-content-card");
-      const projectScroller = event.target.closest?.(".projects-scroll");
-      const innerScroller = projectScroller || aboutCard;
+      const innerScroller = event.target.closest?.(".projects-scroll, .experience-scroll, .about-content-card");
       if (innerScroller && innerScroller.scrollHeight > innerScroller.clientHeight + 1) {
         const hasRoom = event.deltaY > 0
           ? innerScroller.scrollTop + innerScroller.clientHeight < innerScroller.scrollHeight - 1
@@ -101,7 +100,7 @@ export default function PinnedPortfolio() {
     const onTouchStart = (event) => {
       touchStartRef.current = event.touches[0]?.clientY ?? null;
       touchTargetRef.current = event.target;
-      const innerScroller = event.target.closest?.(".projects-scroll, .about-content-card");
+      const innerScroller = event.target.closest?.(".projects-scroll, .experience-scroll, .about-content-card");
       touchScrollStartRef.current = innerScroller ? { element: innerScroller, top: innerScroller.scrollTop } : null;
     };
     const onTouchMove = (event) => {
@@ -133,13 +132,24 @@ export default function PinnedPortfolio() {
       const forward = ["ArrowDown", "PageDown"].includes(event.key) || (event.key === " " && !event.shiftKey);
       const backward = ["ArrowUp", "PageUp"].includes(event.key) || (event.key === " " && event.shiftKey);
       if (!forward && !backward) return;
-      const projectScroller = event.target.closest?.(".projects-scroll");
+      const projectScroller = event.target.closest?.(".projects-scroll, .experience-scroll");
       if (projectScroller && ((forward && projectScroller.scrollTop + projectScroller.clientHeight < projectScroller.scrollHeight - 1) || (backward && projectScroller.scrollTop > 0))) return;
       event.preventDefault();
       requestStage(targetRef.current + (forward ? 1 : -1));
     };
     const handleStageNavigation = (event) => requestStage(Number(event.detail?.stage) || 0);
     const wrapper = wrapperRef.current;
+    // A details page can return directly to the requested pinned stage.
+    const initialSection = new URLSearchParams(window.location.search).get("section");
+    const initialStage = stageIds.indexOf(initialSection);
+    if (initialStage > 0) {
+      stageRef.current = initialStage;
+      targetRef.current = initialStage;
+      setVisibleStage(initialStage);
+      if (initialStage === stageIds.indexOf("projects")) window.dispatchEvent(new Event("portfolio-projects-to-start"));
+      const start = wrapper.getBoundingClientRect().top + window.scrollY;
+      window.scrollTo({ top: start + (wrapper.offsetHeight - window.innerHeight) * initialStage / (stages.length - 1), behavior: "instant" });
+    }
     window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("wheel", onWheel, { passive: false });
     window.addEventListener("keydown", onKeyDown);

@@ -1,6 +1,6 @@
-// ============================================
-// Ye file portfolio ki personal details aur project data rakhti hai.
-// ============================================
+// Stores portfolio profile details and project data.
+// Stores portfolio profile details and project data.
+// Stores portfolio profile details and project data.
 export const profile = {
   name: "Gourav Mahajan",
   role: "Aspiring Software Engineer",
@@ -23,12 +23,12 @@ export const profile = {
     {
       name: "SwadShare",
       description: "Recipe sharing platform built with MERN stack.",
-      link: "", // yaha apne project ki link dalo
+      link: "", // Add the project link here.
       tech: ["MongoDB", "Express", "React", "Node.js"],
     },
     {
       name: "Gen AI Project",
-      description: "Yaha apne Gen AI project ke baare me likho.",
+      description: "Add a description of your Gen AI project here.",
       link: "",
       tech: ["Generative AI", "Next.js"],
     },

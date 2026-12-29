@@ -1,4 +1,4 @@
-// Ye file server memory me email aur IP ke token bucket ko sambhalti hai.
+// Manages email and IP token buckets in server memory.
 type Bucket = {
   tokens: number;
   lastRefillAt: number;

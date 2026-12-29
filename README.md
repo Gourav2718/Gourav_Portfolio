@@ -1,29 +1,44 @@
-# Gourav Mahajan - Portfolio (Next.js Basic Structure)
+# Gourav Mahajan Portfolio
 
-Ye sirf BASIC file structure hai. Website abhi bani nahi hai.
-Is folder ko AI agent ko do aur neeche wala prompt do.
+A portfolio website with a pixel name animation and pinned sections for exploring projects and experience.
 
-## Kaise chalaye (apne laptop pe)
-1. Terminal me is folder me jao
-2. npm install
-3. npm run dev
-4. Browser me kholo: http://localhost:3000
+## Features
 
-## AI Agent ko dene wala PROMPT (copy-paste karo)
+- Pixel name animation that scatters on scroll
+- Pinned stages with dot navigation and slash commands
+- About, Experience, Skills, Projects, and Contact sections
+- Read-only project showcase and experience timeline
+- Contact form with server-side validation and rate limiting
 
-"Ye mera Next.js portfolio ka basic structure hai. Isi structure ko use karke
-meri portfolio website banao. Technology: Next.js (App Router) + Tailwind CSS.
-Meri details data/profile.js me hai, wahi se data lo, hardcode mat karo.
-Sections: Navbar, Hero, About, Skills, Projects, Contact, Footer.
-Projects section me ek feature rakho: user project ka naam aur link add kar
-sake, aur wo project card me open hoke dikhe (iframe preview + Open button).
-Design modern dark theme rakho, mobile responsive rakho.
-Har file me comment likho ki ye file kya karti hai, taaki mujhe understanding ho.
-Ek saath sab mat badlo, pehle batao kya-kya karoge, fir karo."
+## Tech Stack
 
-## Folder samjho
-- app/          -> Page yaha bante hai (page.js = home page)
-- app/layout.js -> Har page ke aas-paas wala hissa (Navbar/Footer yaha)
-- components/   -> Chote hisse (Navbar, Hero, Projects...)
-- data/profile.js -> MERI saari details yaha hai, sirf ye edit karo
-- public/       -> Photo, resume PDF yaha rakho
+Next.js App Router, React, JavaScript, Tailwind CSS, and Resend.
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+Open http://localhost:3000.
+
+## Environment Variables
+
+Create a `.env.local` file with these variable names:
+
+```env
+RESEND_API_KEY=
+CONTACT_FROM_EMAIL=
+CONTACT_TO_EMAIL=
+```
+
+Keep actual values private and out of version control.
+
+## Project Structure
+
+- `app/` contains the layout, page, styles, and API routes.
+- `components/` contains the portfolio sections and interactive UI.
+- `data/` contains profile, project, and experience data.
+- `lib/` contains navigation, email formatting, and rate limiting helpers.
+- `public/` contains static assets.

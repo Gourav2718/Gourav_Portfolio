@@ -1,11 +1,12 @@
-// Ye file slash commands se portfolio ke sections kholti hai.
+// Opens portfolio sections through slash commands.
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import { navigateToStage } from "@/lib/stageNavigation";
+import { navigateToSection } from "@/lib/stageNavigation";
 
 const commands = [
   { command: "/about", label: "About me", detail: "Learn more about me", section: "about" },
+  { command: "/experience", label: "Experience", detail: "Explore professional experience", section: "experience" },
   { command: "/skills", label: "Skills & tools", detail: "Explore my toolkit", section: "skills" },
   { command: "/projects", label: "Projects", detail: "Browse selected work", section: "projects" },
   { command: "/contact", label: "Contact", detail: "Get in touch", section: "contact" },
@@ -19,6 +20,10 @@ export default function CommandPalette() {
   const filtered = useMemo(() => commands.filter((item) => `${item.command} ${item.label}`.toLowerCase().includes(query.toLowerCase())), [query]);
   useEffect(() => {
     const show = () => { setOpen(true); setQuery(""); setActive(0); };
+    if (new URLSearchParams(window.location.search).get("command") === "1") {
+      show();
+      window.history.replaceState(window.history.state, "", "/");
+    }
     const keys = (event) => {
       if ((event.key === "/" && !["INPUT", "TEXTAREA"].includes(document.activeElement?.tagName) && !document.activeElement?.isContentEditable) || ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k")) { event.preventDefault(); show(); }
     };
@@ -30,8 +35,7 @@ export default function CommandPalette() {
   function run(item) {
     close();
     if (item.section) {
-      const stage = ["about", "skills", "projects", "contact"].indexOf(item.section) + 1;
-      navigateToStage(stage);
+      navigateToSection(item.section);
     }
     if (item.action === "agent") window.dispatchEvent(new Event("open-agent-chat"));
   }

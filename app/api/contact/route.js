@@ -1,4 +1,4 @@
-// Ye API request validate karti hai, rate limit lagati hai aur Resend se mail bhejti hai.
+// Validates requests, applies rate limits, and sends email through Resend.
 import { buildOwnerEmail } from "@/lib/ownerEmailTemplate";
 import { refundContactToken, reserveContactToken } from "@/lib/rate-limit";
 
@@ -102,7 +102,7 @@ export async function POST(request) {
     from,
     to: [to],
     reply_to: [email],
-    subject: `Portfolio se message - ${subjectName}`,
+    subject: `Portfolio message - ${subjectName}`,
     text: ownerContent.text,
     html: ownerContent.html,
   });

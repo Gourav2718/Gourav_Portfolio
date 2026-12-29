@@ -1,4 +1,4 @@
-// Ye file poster-style intro, command hint aur moving skills strip dikhati hai.
+// Displays the poster-style intro, command hint, and moving Skills strip.
 "use client";
 
 import { profile } from "@/data/profile";

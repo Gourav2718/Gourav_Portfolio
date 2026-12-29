@@ -1,4 +1,4 @@
-// Ye canvas text ke pixels ko sample karke naam banata aur scroll par bikher deta hai.
+// Samples text on a canvas to form the name from pixels and scatter it on scroll.
 "use client";
 
 import { useEffect, useRef } from "react";
@@ -99,9 +99,9 @@ export default function PixelName() {
       if (!frame) frame = window.requestAnimationFrame(draw);
     }
     function onStageProgress(event) {
-      // About stage wrapper ke 25% point par aata hai; isi travel me naam poora scatter hota hai.
+      // The name fully scatters over the first stage of scroll travel.
       const progress = Math.min(1, Math.max(0, Number(event.detail?.progress) || 0));
-      scrollAmount = Math.min(1, progress * 4);
+      scrollAmount = Math.min(1, progress * 5);
       const visibility = String(1 - scrollAmount);
       const role = canvas.parentElement?.querySelector(".pixel-role");
       const scrollHint = canvas.parentElement?.querySelector(".pixel-scroll");
@@ -129,7 +129,7 @@ export default function PixelName() {
     <section className="pixel-hero" id="top" aria-label={`${profile.name}, ${profile.role}`}>
       <canvas ref={canvasRef} className="pixel-canvas" aria-hidden="true" />
       <p className="pixel-role">{profile.role}</p>
-      <button className="pixel-scroll" onClick={() => window.dispatchEvent(new CustomEvent("portfolio-go-to-stage", { detail: { stage: 1 } }))}><span>Scroll karo</span><i aria-hidden="true">↓</i></button>
+      <button className="pixel-scroll" onClick={() => window.dispatchEvent(new CustomEvent("portfolio-go-to-stage", { detail: { stage: 1 } }))}><span>Scroll down</span><i aria-hidden="true">↓</i></button>
     </section>
   );
 }

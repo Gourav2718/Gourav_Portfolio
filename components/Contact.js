@@ -1,4 +1,4 @@
-// Ye file English contact heading aur secure local API form dikhati hai.
+// Displays the contact heading and form connected to the local API.
 "use client";
 
 import { useEffect, useState } from "react";

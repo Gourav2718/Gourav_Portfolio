@@ -1,4 +1,4 @@
-// Ye SVG circuit path par packet ko pinned scroll progress se chalata hai.
+// Moves a packet along the SVG circuit path using pinned scroll progress.
 "use client";
 
 import { useEffect, useRef, useState } from "react";

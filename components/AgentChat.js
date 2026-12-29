@@ -1,4 +1,4 @@
-// Ye file profile data par local chat replies aur section navigation deti hai.
+// Provides local chat replies and section navigation from profile data.
 "use client";
 
 import { useEffect, useRef, useState } from "react";

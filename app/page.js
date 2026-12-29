@@ -1,4 +1,4 @@
-// Ye file home page ke sections aur interactive tools ko jodti hai.
+// Combines the home page sections and interactive tools.
 import PinnedPortfolio from "@/components/PinnedPortfolio";
 import CommandPalette from "@/components/CommandPalette";
 import AgentChat from "@/components/AgentChat";

@@ -1,4 +1,4 @@
-// Ye SVG background Git branches, commits aur scroll-linked progress glow dikhata hai.
+// Draws Git branches, commits, and scroll-linked progress lighting.
 "use client";
 
 import { useEffect, useRef, useState } from "react";
@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from "react";
 const commits = [
   { name: "START", message: "commit: start", x: 65, y: 470, labelX: 82, labelY: 492 },
   { name: "ABOUT", message: "commit: about", x: 265, y: 235, labelX: 282, labelY: 225 },
+  { name: "EXPERIENCE", message: "commit: experience", x: 425, y: 370, labelX: 442, labelY: 352 },
   { name: "SKILLS", message: "commit: skills", x: 500, y: 440, labelX: 517, labelY: 463 },
   { name: "PROJECTS", message: "commit: projects", x: 735, y: 205, labelX: 752, labelY: 195 },
   { name: "CONTACT", message: "commit: contact", x: 935, y: 425, labelX: 920, labelY: 450, anchor: "end" },
@@ -33,7 +34,7 @@ export default function GitCommitBackground() {
       const point = route.getPointAtLength(length * progress);
       light.setAttribute("cx", `${point.x}`);
       light.setAttribute("cy", `${point.y}`);
-      const nextCommit = Math.min(4, Math.round(progress * 4));
+      const nextCommit = Math.min(commits.length - 1, Math.round(progress * (commits.length - 1)));
       if (nextCommit !== currentCommitRef.current) {
         currentCommitRef.current = nextCommit;
         setActiveCommit(nextCommit);

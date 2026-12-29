@@ -1,4 +1,4 @@
-// Ye helper mouse ke paas halka ambient glow move karta hai.
+// Moves a subtle ambient glow near the pointer.
 "use client";
 
 import { useEffect } from "react";

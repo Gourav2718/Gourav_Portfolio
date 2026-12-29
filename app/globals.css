@@ -1,4 +1,4 @@
-/* Ye file dark theme, responsive layout aur simple transitions set karti hai. */
+/* Sets the dark theme, responsive layout, and transitions. */
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
 @tailwind base;
 @tailwind components;
@@ -61,7 +61,7 @@ kbd, .command-name, .project-number, .section-kicker, .eyebrow { font-family: "J
 @media (max-width: 760px) { .hero { min-height: 640px; }.hero h1 { font-size: clamp(50px, 12vw, 76px); letter-spacing: -4px; }.hero-art { right: -35px; }.content-section { gap: 18px; } }
 @media (prefers-reduced-motion: reduce) { .reveal-section { opacity: 1; transform: none; transition: none; }.skill-card, .project-card { transition: none; } }
 
-/* Ye rules readable font sizes aur relaxed line spacing set karte hain. */
+/* Sets readable font sizes and relaxed line spacing. */
 body { font-size: 18px; line-height: 1.75; }
 .nav-links a { font-size: 16px; }
 .button { font-size: 18px; }
@@ -81,7 +81,7 @@ body { font-size: 18px; line-height: 1.75; }
   .skill-card-head h3, .project-info h3{ font-size: 21px; }
 }
 
-/* Ye creative layer poster hero, bento cards aur cursor glow banati hai. */
+/* Styles the poster hero, bento cards, and cursor glow. */
 :root { --pointer-x: 50vw; --pointer-y: 35vh; }
 body::after { content: ""; position: fixed; z-index: 0; inset: 0; pointer-events: none; background: radial-gradient(340px circle at var(--pointer-x) var(--pointer-y), rgba(141, 113, 255, .075), transparent 72%); }
 .site-header, main, .footer, .agent-widget { position: relative; z-index: 1; }
@@ -134,7 +134,7 @@ body::after { content: ""; position: fixed; z-index: 0; inset: 0; pointer-events
   .project-card:hover { transform: none; }
 }
 
-/* Ye styles full-screen pixel hero aur simple command navbar set karti hain. */
+/* Styles the full-screen pixel hero and command navbar. */
 .site-header { position: fixed; inset: 0 0 auto; z-index: 30; width: 100%; border: 0; background: linear-gradient(180deg, rgba(7, 7, 13, .7), transparent); backdrop-filter: none; }
 .nav-wrap { max-width: 100%; height: 76px; padding-left: clamp(20px, 4vw, 62px); padding-right: clamp(20px, 4vw, 62px); }
 .navbar-name { color: #f2efff; font: 500 14px "JetBrains Mono", monospace; letter-spacing: 0; }
@@ -150,7 +150,7 @@ body::after { content: ""; position: fixed; z-index: 0; inset: 0; pointer-events
 @media (max-width: 700px) { .pixel-role { top: 61%; font-size: 10px; }.pixel-scroll { bottom: 25px; } }
 @media (prefers-reduced-motion: reduce) { .pixel-scroll i { animation: none; } }
 
-/* Ye styles sticky stage viewport aur uske scene transitions chalati hain. */
+/* Styles the sticky stage viewport and transitions. */
 body { overflow-x: hidden; }
 .pinned-portfolio { position: relative; height: 500vh; height: 500svh; background: #08080e; }
 .pinned-viewport { position: sticky; top: 0; width: 100%; height: 100vh; height: 100svh; overflow: hidden; isolation: isolate; background: #08080e; }
@@ -172,11 +172,11 @@ body { overflow-x: hidden; }
 @media (max-width: 430px) { .stage-content { padding-right: 30px; padding-left: 17px; }.stage-kicker { left: 17px; }.projects-stage .project-grid { grid-template-columns: 1fr; max-height: 36vh; overflow-y: auto; }.projects-stage .project-card:nth-child(n+3) { display: none; }.projects-stage .project-preview { height: 46px; }.projects-stage .project-info { padding: 5px 8px; }.projects-stage .project-info h3 { display: inline-block; margin-right: 8px; }.projects-stage .project-tags { display: none; }.projects-stage .project-actions { display: inline-flex; margin: 0; }.projects-stage .projects-heading .project-count { display: none; }.about-stage-inner h2 { font-size: 39px; }.about-stage-inner > p { font-size: 14px; } }
 @media (prefers-reduced-motion: reduce) { .pinned-panel, .float-word, .skill-word { transition: none; animation: none; } }
 
-/* Ye layer subtle circuit background aur moving data packet ko style karti hai. */
+/* Styles the circuit background and moving data packet. */
 .pinned-viewport { background-image: radial-gradient(circle at 16% 28%, rgba(120, 151, 231, .05) 0 1px, transparent 2px), radial-gradient(circle at 82% 32%, rgba(177, 144, 255, .045) 0 1px, transparent 2px), linear-gradient(rgba(119, 133, 194, .022) 1px, transparent 1px), linear-gradient(90deg, rgba(119, 133, 194, .022) 1px, transparent 1px); background-size: 107px 93px, 137px 121px, 72px 72px, 72px 72px; }
 .pinned-panel { z-index: 2; }.pinned-panel-0 .pixel-hero { background: transparent; }.pinned-panel-0 .pixel-hero::before { opacity: .5; }
 
-/* Ye background Git branch graph ko full viewport me halki roshni deta hai. */
+/* Styles the full-screen Git branch background. */
 .git-graph-background { position: absolute; z-index: 1; inset: 0; overflow: hidden; pointer-events: none; background-image: radial-gradient(circle at 17% 23%, rgba(158, 143, 235, .055) 0 1px, transparent 2px), radial-gradient(circle at 76% 72%, rgba(129, 161, 229, .045) 0 1px, transparent 2px); background-size: 83px 97px, 131px 113px; }
 .git-graph-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
 .git-branch, .git-route-measure, .git-route-progress { fill: none; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
@@ -188,7 +188,7 @@ body { overflow-x: hidden; }
 @media (max-width: 700px) { .git-branch-main { stroke-opacity: .58; }.git-branch-side { stroke-opacity: .55; }.git-route-progress { stroke-width: 1.2; opacity: .42; }.commit-name { font-size: 7px; letter-spacing: .3px; }.commit-message { font-size: 6px; }.git-commit { opacity: .72; }.git-commit.active { opacity: 1; }.git-moving-light { r: 3.5; stroke-width: 3; }.merge-success { font-size: 10px; } }
 @media (prefers-reduced-motion: reduce) { .git-commit, .commit-halo, .commit-ring, .commit-name, .commit-message { transition: none; } }
 
-/* Ye contrast overrides text ko clear aur background network ko soft rakhte hain. */
+/* Keeps text readable and the background network subtle. */
 :root { --bg: #08080e; --text: #ffffff; --muted: #d4d4d8; --accent: #a78bfa; }
 body { color: #ffffff; background: radial-gradient(ellipse at 12% 18%, rgba(115, 73, 220, .055), transparent 34%), radial-gradient(ellipse at 88% 46%, rgba(115, 73, 220, .045), transparent 32%), #08080e; }
 .pinned-viewport { background-image: radial-gradient(circle at 16% 28%, rgba(167, 139, 250, .025) 0 1px, transparent 2px), radial-gradient(circle at 82% 32%, rgba(167, 139, 250, .022) 0 1px, transparent 2px), linear-gradient(rgba(167, 139, 250, .011) 1px, transparent 1px), linear-gradient(90deg, rgba(167, 139, 250, .011) 1px, transparent 1px); }
@@ -217,7 +217,7 @@ body::after { background: radial-gradient(340px circle at var(--pointer-x) var(-
 .merge-success { color: #d4d4d8; text-shadow: 0 1px 12px #000; }.merge-success span { color: #a78bfa; }
 .project-info > p, .project-count, .project-number, .text-link{ color: #d4d4d8; }
 
-/* Ye scene transitions purana panel pehle hata kar naya panel dikhati hain. */
+/* Transitions between stages by hiding the previous panel first. */
 .pinned-panel { opacity: 0; transform: translate3d(0, 10px, 0); transition: none; }
 .pinned-panel.is-visible { opacity: 1; transform: translate3d(0, 0, 0); }
 .pinned-panel.is-exiting { animation: stage-leave 300ms ease-in forwards; }
@@ -240,7 +240,7 @@ body::after { background: radial-gradient(340px circle at var(--pointer-x) var(-
 .pinned-viewport[data-active-stage="4"] .git-commit.active .commit-ring { fill: rgba(251, 191, 36, .68); stroke: rgba(253, 230, 138, .75); }
 @media (prefers-reduced-motion: reduce) { .pinned-panel.is-exiting, .pinned-panel.is-entering { animation-duration: 1ms; } }
 
-/* Ye styles sirf About content panel aur uske stats ko readable banati hain. */
+/* Styles the About content and statistics. */
 .about-detail-stage { padding: 88px clamp(30px, 7vw, 108px) 38px; }
 .about-content-card { width: min(100%, 900px); max-height: calc(100svh - 128px); overflow-y: auto; overscroll-behavior: contain; padding: clamp(20px, 3vw, 34px); border: 1px solid rgba(167, 139, 250, .19); border-radius: 12px; background: rgba(9, 9, 16, .88); box-shadow: 0 24px 90px rgba(0, 0, 0, .36); backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px); scrollbar-color: rgba(167, 139, 250, .35) transparent; }
 .about-label { display: block; margin-bottom: 12px; color: #a78bfa; font: 600 11px "JetBrains Mono", monospace; letter-spacing: .2em; }
@@ -250,7 +250,7 @@ body::after { background: radial-gradient(340px circle at var(--pointer-x) var(-
 @media (max-width: 760px) { .about-detail-stage { padding: 82px 34px 28px 18px; }.about-content-card { max-height: calc(100svh - 112px); padding: 19px; }.about-content-card h2 { font-size: clamp(31px, 8vw, 42px); }.about-paragraphs p { font-size: 16px; line-height: 1.65; margin-bottom: 11px; }.about-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 16px; }.about-stat { padding: 10px; }.about-stat strong { font-size: 18px; } }
 @media (max-width: 430px) { .about-detail-stage { padding-right: 31px; padding-left: 12px; }.about-content-card { max-height: calc(100svh - 104px); padding: 15px; }.about-content-card h2 { font-size: 31px; }.about-paragraphs p { font-size: 16px; }.about-stat strong { font-size: 16px; }.about-stat span { font-size: 10px; } }
 
-/* Ye final theme warm black, cream aur burnt orange use karti hai. */
+/* Defines the warm black, cream, and burnt orange theme. */
 :root { --bg: #0E0D0B; --surface: #1A1815; --surface-raised: #211E1A; --line: rgba(242, 237, 228, .1); --text: #F2EDE4; --muted: #A8A29E; --accent: #FF5C28; --accent-dark: #2A1710; }
 body { color: #F2EDE4; background: radial-gradient(ellipse at 17% 24%, rgba(255, 92, 40, .055), transparent 36%), radial-gradient(ellipse at 84% 70%, rgba(255, 92, 40, .035), transparent 34%), #0E0D0B; font-family: Inter, sans-serif; }
 h1, h2, h3, .brand, .about-stage-inner h2, .skills-stage h2, .projects-stage .section-title, .contact-stage-inner h2, .about-content-card h2, .about-story > p, .location-card strong, .building-card strong, .number-card strong, .skill-card-head h3, .project-info h3, .about-stat strong { font-family: Fraunces, Georgia, serif; }
@@ -287,14 +287,14 @@ body::after { background: radial-gradient(340px circle at var(--pointer-x) var(-
 .stage-kicker, .section-lead, .project-info > p, .about-stage-inner > p { color: #A8A29E; }
 .contact-stage-email span { color: #FF5C28; }
 
-/* Ye background layers warm light, fine grain aur soft vignette add karte hain. */
+/* Adds warm lighting, fine grain, and a soft vignette. */
 body { background: #0E0D0B; }
 body::before { content: ""; position: fixed; z-index: 0; inset: 0; pointer-events: none; opacity: .13; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.92' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.32'/%3E%3C/svg%3E"); background-size: 180px 180px; mix-blend-mode: soft-light; }
 .pinned-viewport { background-color: #0E0D0B; background-image: radial-gradient(ellipse at top left, rgba(255, 92, 40, .1), transparent 48%), radial-gradient(ellipse at bottom right, rgba(242, 237, 228, .06), transparent 44%), radial-gradient(ellipse at center, transparent 44%, rgba(0, 0, 0, .38) 100%), radial-gradient(circle at 16% 28%, rgba(242, 237, 228, .018) 0 1px, transparent 2px), radial-gradient(circle at 82% 32%, rgba(242, 237, 228, .016) 0 1px, transparent 2px); background-size: auto, auto, auto, 107px 93px, 137px 121px; }
 .pinned-viewport::after { background: radial-gradient(ellipse at 50% 48%, rgba(255, 92, 40, .025), transparent 64%); }
 .pinned-panel-0 .pixel-hero { background: transparent; }.pinned-panel-0 .pixel-hero::before { background: transparent; opacity: 1; }
 
-/* Ye overrides section cards ko khula rakhkar sirf fine separators chhodte hain. */
+/* Keeps sections open with fine separators. */
 .about-content-card { width: min(100%, 900px); max-height: calc(100svh - 128px); overflow-y: auto; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; scrollbar-color: rgba(255, 92, 40, .32) transparent; }
 .about-stat { padding: 10px 12px; border: 0; border-left: 1px solid rgba(242, 237, 228, .1); border-radius: 0; background: transparent; }.about-stat:first-child { border-left: 0; }
 .skill-card, .bento-card, .about-note { border: 0; border-radius: 0; background: transparent; box-shadow: none; backdrop-filter: none; }
@@ -304,7 +304,7 @@ body::before { content: ""; position: fixed; z-index: 0; inset: 0; pointer-event
 .project-info { background: transparent; } .contact-form input, .contact-form textarea { border: 0; border-bottom: 1px solid rgba(242, 237, 228, .18); border-radius: 0; background: transparent; }.skill-tag { padding: 0; border: 0; border-radius: 0; background: transparent; }
 @media (max-width: 760px) { .about-content-card { max-height: calc(100svh - 112px); }.about-stat:first-child, .about-stat:nth-child(3) { border-left: 0; }.about-stat:nth-child(3), .about-stat:nth-child(4) { border-top: 1px solid rgba(242, 237, 228, .1); padding-top: 12px; } }
 
-/* Puri pinned screen ka background outer wrapper se aata hai; andar ke layers transparent hain. */
+/* Sets the background on the outer wrapper and keeps inner layers transparent. */
 .pinned-portfolio { background-color: #0A0A0A; }
 .pinned-viewport { background: transparent !important; }
 .pinned-panel, .pixel-hero, .pixel-hero::before { background: transparent !important; }
@@ -312,7 +312,7 @@ body::before { content: ""; position: fixed; z-index: 0; inset: 0; pointer-event
 .git-commit:not(.active) { fill: color-mix(in srgb, var(--scene-line-color, #FFFFFF) 7%, transparent); }
 .git-commit:not(.active) .commit-ring { fill: color-mix(in srgb, var(--scene-line-color, #FFFFFF) 5%, transparent); stroke: color-mix(in srgb, var(--scene-line-color, #FFFFFF) 8%, transparent); }
 
-/* Har stage dark charcoal rahe, aur text, navbar aur Git line ka contrast stable rahe. */
+/* Keeps the dark background and text contrast consistent across stages. */
 :root { --bg: #050505; --surface: #101216; --surface-raised: #16181B; --line: rgba(255, 255, 255, .12); --text: #FFFFFF; --muted: #B8BCC4; --accent: #FF5C28; --scene-text: #FFFFFF; --scene-paragraph: #B8BCC4; --scene-line-color: #FFFFFF; }
 body { color: #FFFFFF; background: #050505; }
 .pinned-portfolio { background-color: #050505 !important; }
@@ -345,7 +345,7 @@ body { color: #FFFFFF; background: #050505; }
 .palette-option.active, .chat-message.agent { background: rgba(255, 255, 255, .07) !important; }
 .chat-form button { background: #FF5C28 !important; color: #FFFFFF !important; }
 
-/* Ye skills stage bade icons aur dashed diagonal zigzag ke saath hover/touch par skills dikhata hai. */
+/* Styles the Skills timeline and its hover and touch interactions. */
 .skills-stage { gap: 0; padding-top: 78px; padding-bottom: 12px; }
 .skills-stage h2 { margin: 0 0 0; color: #FFFFFF !important; font-size: clamp(36px, 4.5vw, 54px); font-weight: 700; line-height: 1.02; }
 .skills-stage h2 span { color: #FF5C28 !important; }
@@ -377,7 +377,7 @@ body { color: #FFFFFF; background: #050505; }
   .skills-category-trigger:hover .skills-category-title { color: #FF5C28; }
 }
 
-/* Git graph ko sirf line rakho; SVG fill path ke neeche polygon bhar sakta hai. */
+/* Keeps the Git graph as strokes without an area fill. */
 :root { --bg: #050505; }
 body { background: #050505 !important; }
 .pinned-portfolio { background: #050505 !important; }
@@ -391,7 +391,7 @@ body { background: #050505 !important; }
 .git-commit.active .commit-name, .git-commit.active .commit-message { fill: #B8BCC4 !important; }
 .git-branch-main, .git-branch-side, .branch-lower, .branch-cross { stroke: #FFFFFF !important; stroke-opacity: .08 !important; }
 .pinned-panel, .stage-content { background: transparent !important; }
-/* Orange accent ko allowed heading, active commit aur open Skills node tak rakho. */
+/* Limits the orange accent to headings, active commits, and open Skills nodes. */
 .pixel-hero::before, body::after, .about-stage::before, .skills-stage::before, .projects-stage::before, .contact-stage::before { background: transparent !important; }
 .nav-command:hover, .nav-command:focus-visible, .nav-command:hover span, .nav-command:focus-visible span { color: #FFFFFF !important; border-color: rgba(255, 255, 255, .5) !important; }
 .pixel-scroll i, .stage-indicator i.current, .about-label, .merge-success span, .contact-stage-email span, .skill-word:hover, .skill-word-1:hover { color: #B8BCC4 !important; text-shadow: none !important; }
@@ -402,7 +402,7 @@ body { background: #050505 !important; }
 .skills-category-trigger:hover .skills-category-title, .skills-category-trigger:focus-visible .skills-category-title, .skills-category-trigger.is-touch-open .skills-category-title { color: #FFFFFF !important; }
 .skills-category-trigger:hover .skills-icon-circle, .skills-category-trigger:focus-visible .skills-icon-circle, .skills-category-trigger.is-touch-open .skills-icon-circle { border-color: #FF5C28 !important; background: #FF5C28 !important; color: #050505 !important; }
 
-/* Contact section mein open layout, underline fields aur responsive message form hai. */
+/* Styles the open Contact layout, underlined fields, and responsive form. */
 .contact-stage-inner { display: grid; grid-template-columns: minmax(0, .9fr) minmax(280px, 1.1fr); align-items: center; gap: clamp(38px, 8vw, 116px); width: min(100%, 1000px); margin: 0 auto; text-align: left; }
 .contact-copy h2 { max-width: 520px; margin: 0 0 22px; font-size: clamp(46px, 6vw, 82px); line-height: .98; letter-spacing: -.07em; }
 .contact-copy > p { max-width: 440px; margin: 0; color: #D6D9DE; font-size: clamp(15px, 1.45vw, 18px); line-height: 1.7; }
@@ -453,7 +453,7 @@ body { background: #050505 !important; }
 }
 @media (prefers-reduced-motion: reduce) { .contact-message-form, .contact-field input, .contact-field textarea, .contact-submit, .contact-token-status span { transition: none; } }
 
-/* Ye seedhi dot rail stage navigation, hover label aur keyboard focus dikhati hai. */
+/* Styles the straight dot navigation, hover labels, and keyboard focus. */
 .stage-indicator { position: absolute; z-index: 25; top: 50%; right: clamp(12px, 1.5vw, 22px); width: 24px; height: 200px; transform: translateY(-50%); }
 .stage-indicator::before { content: ""; position: absolute; top: 12px; bottom: 12px; left: 50%; width: 1px; background: rgba(255, 255, 255, .1); transform: translateX(-50%); }
 .stage-nav-button { position: absolute; left: 0; display: grid; width: 24px; height: 24px; place-items: center; padding: 0; border: 0; background: transparent; cursor: pointer; }
@@ -518,7 +518,7 @@ body { background: #050505 !important; }
   .skills-tag { min-height: 22px; padding: 3px 6px; font-size: 10px; }
 }
 
-/* Ye shared scale headings, spacing aur chote screen-fit ko ek jagah se sambhalta hai. */
+/* Controls shared heading sizes, spacing, and small screen fit. */
 :root {
   --portfolio-heading-scale: .8;
   --portfolio-copy-size: clamp(15px, 1.1vw, 17px);
@@ -613,7 +613,7 @@ body { background: #050505 !important; }
   .contact-copy h2 { font-size: calc(clamp(40px, 11vw, 50px) * var(--portfolio-heading-scale)); }
 }
 
-/* Ye project stage ko zigzag showcase banati hai, aur har row ko andar scroll-snap karti hai. */
+/* Styles the zigzag project showcase and its scroll snapping. */
 .projects-main { display: flex; flex: 1; flex-direction: column; min-height: 0; gap: 10px; }
 .projects-heading { flex: 0 0 auto; }
 .projects-scroll { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scroll-behavior: smooth; scroll-snap-type: y mandatory; scrollbar-width: thin; scrollbar-color: rgba(214, 217, 222, .22) transparent; padding-right: 8px; }
@@ -666,7 +666,7 @@ body { background: #050505 !important; }
   .project-row-links { margin-top: 10px; }
 }
 
-/* Ye About typography ko shared section scale par rakhti hai aur content ko internal scroll se bachati hai. */
+/* Keeps About typography consistent with other sections. */
 .about-content-card { max-height: none; overflow: visible; padding: 0; }
 .about-content-card h2 { margin-bottom: 10px; font-size: calc(clamp(36px, 4.5vw, 54px) * var(--portfolio-heading-scale)); line-height: 1.02; }
 .about-paragraphs p { margin-bottom: 7px; color: #D6D9DE; font-family: Inter, sans-serif; font-size: var(--portfolio-copy-size); font-weight: 400; line-height: 1.6; }
@@ -684,7 +684,7 @@ body { background: #050505 !important; }
   .about-paragraphs p { font-size: 15px; }
 }
 
-/* Ye 360px phone par navigation aur skills ke tap layout ko fit rakhti hai. */
+/* Fits navigation and Skills interactions on 360px phones. */
 @media (max-width: 420px) {
   .nav-wrap { height: 58px; gap: 8px; padding-right: 12px; padding-left: 12px; }
   .navbar-name { flex: 0 1 auto; min-width: 0; font-size: 12px; white-space: nowrap; }
@@ -725,5 +725,144 @@ body { background: #050505 !important; }
   .contact-stage-inner { gap: 12px; }
   .contact-message-form { gap: 8px; padding: 10px 11px; }
   .contact-field input, .contact-field textarea { min-width: 0; }
+}
+
+/* Styles scrolling, dot navigation, and the Experience timeline for six stages. */
+.pinned-portfolio { height: 600vh; height: 600svh; }
+.pinned-viewport { --scene-glow: rgba(255, 92, 40, .025) !important; }
+.stage-indicator { display: flex; flex-direction: column; align-items: center; gap: 16px; height: auto; }
+.stage-indicator .stage-nav-button:nth-of-type(n) { position: relative; top: auto; left: auto; flex: 0 0 24px; }
+.stage-indicator::before { top: 12px; bottom: 12px; }
+.experience-stage h2 { margin: 0 0 24px; color: #FFFFFF; font: 700 calc(clamp(36px, 4.5vw, 54px) * var(--portfolio-heading-scale))/1.02 Fraunces, Georgia, serif; letter-spacing: -.05em; }
+.experience-scroll { width: min(100%, 820px); max-height: 70%; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: rgba(255,255,255,.22) transparent; }
+.experience-timeline { position: relative; padding: 8px 12px 65px 38px; }
+.experience-timeline::before { content: ""; position: absolute; left: 8px; top: 12px; bottom: 0; width: 1px; background: linear-gradient(to bottom, rgba(255,255,255,.22) 65%, transparent); }
+.experience-entry { position: relative; padding-bottom: 30px; }
+.experience-entry:last-child { padding-bottom: 0; }
+.experience-dot { position: absolute; left: -35px; top: 8px; width: 11px; height: 11px; border-radius: 50%; background: #FF5C28; box-shadow: 0 0 12px rgba(255,92,40,.25); }
+.experience-entry h3 { margin: 0 0 5px; color: #FFFFFF; font: 700 clamp(22px, 3vw, 36px)/1.15 Fraunces, Georgia, serif; }
+.experience-meta { margin: 0 0 12px; color: #B8BCC4; font-size: var(--portfolio-copy-size); }
+.experience-description { max-width: 650px; margin: 0; color: #D6D9DE; font: 400 var(--portfolio-copy-size)/1.6 Inter, sans-serif; }
+.experience-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 14px; }
+.experience-tags span { padding: 4px 10px; border: 1px solid rgba(214,217,222,.24); border-radius: 999px; background: rgba(255,255,255,.045); color: #D6D9DE; font: 12px/1.2 Inter, sans-serif; }
+
+/* Keeps the About intro, availability, and education in an open layout. */
+.about-content-card { border: 0; border-radius: 0; background: transparent; box-shadow: none; backdrop-filter: none; }
+.about-label { color: #FFFFFF !important; margin-bottom: 12px; }
+.about-availability { display: flex; align-items: center; gap: 10px; margin: 18px 0 0; color: #FFFFFF; font: 600 var(--portfolio-copy-size)/1.4 Inter, sans-serif; }
+.about-availability span { width: 9px; height: 9px; flex: 0 0 9px; border-radius: 50%; background: #FF5C28; box-shadow: 0 0 10px rgba(255,92,40,.3); }
+.about-education { margin-top: 28px; }
+.about-education h3 { margin: 0 0 6px; color: #FF5C28; font: 600 15px/1.4 "JetBrains Mono", monospace; letter-spacing: .1em; }
+.about-education p { margin: 0; color: #FFFFFF; font: 600 var(--portfolio-copy-size)/1.5 Inter, sans-serif; }
+.about-education > span { color: #D6D9DE; font: 400 var(--portfolio-copy-size)/1.5 Inter, sans-serif; }
+.about-content-card { max-height: calc(100% - 8px); overflow-y: auto; overscroll-behavior: contain; }
+.about-content-card h2 { margin-bottom: 7px; }
+.about-paragraphs p { margin-bottom: 5px; line-height: 1.45; }
+.about-education { margin-top: 18px; }
+@media (max-width: 760px) {
+  .about-detail-stage { padding-top: 58px; padding-bottom: 20px; }
+  .about-availability { margin-top: 12px; }
+  .about-education { margin-top: 12px; }
+  .about-paragraphs p { line-height: 1.4; }
+}
+@media (max-width: 760px) {
+  .stage-indicator { gap: 12px; }
+  .stage-indicator .stage-nav-button:nth-of-type(n) { flex-basis: 20px; }
+  .experience-stage h2 { margin-bottom: 16px; font-size: calc(clamp(32px, 7vw, 42px) * var(--portfolio-heading-scale)); }
+  .experience-timeline { padding-left: 26px; padding-right: 4px; }
+  .experience-timeline::before { left: 5px; }
+  .experience-dot { left: -25px; width: 9px; height: 9px; }
+  .experience-entry h3 { font-size: clamp(20px, 5.5vw, 28px); }
+}
+@media (max-width: 420px) {
+  .stage-indicator { gap: 12px; }
+  .stage-indicator .stage-nav-button:nth-of-type(n) { flex-basis: 16px; }
+}
+
+/* Project detail pages use an open, readable column. */
+.project-row-links .project-details-link { color: #FF5C28; }
+.project-row-links .project-details-link:hover { color: #FFFFFF; }
+.project-detail { width: min(100% - 40px, 820px); margin: 0 auto; padding: 100px 0 60px; color: #FFFFFF; overflow-wrap: anywhere; }
+.detail-back { display: inline-block; color: #D6D9DE; margin-bottom: 32px; }
+.detail-back:hover, .detail-links a { color: #FF5C28; }
+.detail-heading > span { color: #FF5C28; font: 500 15px "JetBrains Mono", monospace; }
+.project-detail h1 { margin: 6px 0 12px; font-size: clamp(36px, 6vw, 72px); line-height: 1.05; }
+.detail-heading p, .detail-section p { color: #D6D9DE; font: 400 17px/1.65 Inter, sans-serif; }
+.detail-heading { margin-bottom: 24px; }
+.detail-preview { width: 100%; }
+.detail-preview .project-overview-art { aspect-ratio: 1.65; }
+.detail-section { margin-top: 30px; }
+.detail-section h2 { margin: 0 0 8px; font-size: clamp(22px, 3vw, 32px); }
+.detail-section p { margin: 0; }
+.detail-section .detail-preview + .detail-preview { margin-top: 14px; }
+.detail-links { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 24px; }
+@media (max-width: 760px) {
+  .project-detail { width: calc(100% - 32px); padding-top: 76px; }
+  .detail-heading p, .detail-section p { font-size: 16px; }
+}
+
+/* Six metro routes keep every skill visible without popups. */
+.metro-stage { gap: 0; }
+.metro-map { width: min(100%, 1050px); height: min(66vh, 540px); display: grid; grid-template-rows: repeat(6, minmax(0, 1fr)); margin: 0 auto; }
+.metro-line { display: grid; grid-template-columns: minmax(170px, 25%) minmax(0, 1fr); align-items: center; min-height: 0; color: #D6D9DE; transition: color .2s ease, opacity .2s ease; }
+.metro-title { display: flex; align-items: center; gap: 10px; padding: 0 10px 0 0; border: 0; background: none; color: #FFFFFF; text-align: left; font: 700 clamp(15px, 1.55vw, 22px)/1.15 Inter, sans-serif; cursor: pointer; }
+.metro-title:focus-visible { outline: 2px solid #FF5C28; outline-offset: 4px; }
+.metro-number { display: grid; place-items: center; flex: 0 0 27px; width: 27px; height: 27px; border: 1px solid currentColor; border-radius: 50%; font: 600 13px/1 "JetBrains Mono", monospace; }
+.metro-track { position: relative; display: grid; grid-template-columns: repeat(var(--stations), minmax(0, 1fr)); height: 100%; margin: 0; padding: 0; list-style: none; }
+.metro-track::before { content: ""; position: absolute; top: 50%; left: calc(50% / var(--stations)); right: calc(50% / var(--stations)); height: 2px; background: currentColor; opacity: .65; }
+.metro-station { position: relative; display: grid; place-items: center; min-width: 0; }
+.metro-stop { position: relative; z-index: 1; width: 11px; height: 11px; border: 2px solid currentColor; border-radius: 50%; background: #050505; }
+.metro-label { position: absolute; bottom: calc(50% + 10px); left: 50%; transform: translateX(-50%); display: flex; align-items: center; justify-content: center; gap: 5px; width: max-content; max-width: calc(100% + 8px); text-align: center; font: 500 clamp(13px, 1.15vw, 16px)/1.2 Inter, sans-serif; }
+.metro-station:nth-child(even) .metro-label { top: calc(50% + 10px); bottom: auto; }
+.skill-symbol { flex: 0 0 16px; width: 16px; height: 16px; }
+.skill-symbol-text { display: grid; place-items: center; font: 700 10px/1 "JetBrains Mono", monospace; }
+@media (hover: hover) and (pointer: fine) {
+  .metro-line:hover { color: #FF5C28; }
+  .metro-line:hover .metro-label, .metro-line:hover .metro-title { color: #FFFFFF; font-weight: 700; }
+  .metro-map:has(.metro-line:hover) .metro-line:not(:hover) { opacity: .58; }
+}
+.metro-line:has(.metro-title:focus-visible) { color: #FF5C28; }
+.metro-line:has(.metro-title:focus-visible) .metro-label { color: #FFFFFF; font-weight: 700; }
+@media (max-width: 760px) {
+  .metro-map { height: auto; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto; gap: 12px 14px; margin-top: 10px; }
+  .metro-line { display: flex; flex-direction: column; align-items: stretch; justify-content: flex-start; }
+  .metro-title { gap: 6px; min-height: 32px; padding: 0; font-size: 14px; }
+  .metro-number { flex-basis: 21px; width: 21px; height: 21px; font-size: 11px; }
+  .metro-track { display: flex; flex-direction: column; height: auto; margin: 4px 0 0 8px; }
+  .metro-track::before { top: 10px; bottom: 10px; left: 0; right: auto; width: 2px; height: auto; }
+  .metro-station { display: flex; align-items: center; gap: 7px; min-height: 22px; }
+  .metro-stop { flex: 0 0 9px; width: 9px; height: 9px; margin-left: -3px; }
+  .metro-label, .metro-station:nth-child(even) .metro-label { position: static; transform: none; width: auto; max-width: 100%; text-align: left; justify-content: flex-start; font-size: 13px; }
+  .skill-symbol { flex-basis: 13px; width: 13px; height: 13px; }
+  .metro-line.is-selected { color: #FF5C28; }
+  .metro-line.is-selected .metro-label { color: #FFFFFF; font-weight: 700; }
+  .metro-map:has(.metro-line.is-selected) .metro-line:not(.is-selected) { opacity: .58; }
+}
+@media (max-width: 760px) and (max-height: 600px) {
+  .metro-map { gap: 7px 12px; margin-top: 5px; }
+  .metro-station { min-height: 19px; }
+  .metro-title { min-height: 27px; }
+}
+@media (prefers-reduced-motion: reduce) { .metro-line { transition: none; } }
+
+/* Give the Skills map more room while keeping its stations inside the stage. */
+.pinned-viewport[data-active-stage="3"] .git-commit .commit-name,
+.pinned-viewport[data-active-stage="3"] .git-commit .commit-message { display: none; }
+
+@media (min-width: 761px) {
+  .skills-stage.metro-stage { max-width: none; padding-inline: clamp(24px, 5vw, 88px); }
+  .metro-stage h2 { margin-bottom: 0; }
+  .metro-map { width: 100%; height: min(72vh, 650px); }
+  .metro-line { grid-template-columns: minmax(185px, 22%) minmax(0, 1fr); column-gap: clamp(22px, 3vw, 52px); }
+  .metro-label { bottom: calc(50% + 14px); }
+  .metro-station:nth-child(even) .metro-label { top: calc(50% + 14px); }
+}
+@media (max-width: 760px) {
+  .metro-station { min-height: 25px; }
+  .metro-map { gap: 14px 16px; }
+}
+@media (max-width: 760px) and (max-height: 600px) {
+  .metro-station { min-height: 21px; }
+  .metro-map { gap: 8px 12px; }
 }
 

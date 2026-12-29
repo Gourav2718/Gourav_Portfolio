@@ -1,4 +1,4 @@
-// Ye helper sections ko viewport me aane par soft reveal animation deta hai.
+// Reveals sections as they enter the viewport.
 "use client";
 
 import { useEffect } from "react";

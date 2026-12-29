@@ -1,4 +1,4 @@
-// Ye file sabhi pages ke liye shared navbar aur footer dikhati hai.
+// Provides the shared navbar and layout for all pages.
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import { profile } from "@/data/profile";

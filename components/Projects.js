@@ -1,7 +1,8 @@
-// Ye file data/projects.js se read-only zigzag project showcase dikhati hai.
+// Displays the read-only zigzag project showcase from data/projects.js.
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Link from "next/link";
 import { projects } from "@/data/projects";
 
 function projectHost(project) {
@@ -37,7 +38,6 @@ export default function Projects() {
 
   return (
     <section id="projects" className="section-shell content-section bento-section stage-content projects-stage" data-word="WORK">
-      <div className="stage-kicker">03 / PROJECTS</div>
       <div className="section-main projects-main">
         <div className="projects-heading">
           <div>
@@ -75,6 +75,10 @@ export default function Projects() {
                   <div className="project-row-links">
                     {project.link && <a href={project.link} target="_blank" rel="noreferrer">Live Website <span aria-hidden="true">↗</span></a>}
                     {project.github && <a href={project.github} target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>}
+                    <Link className="project-details-link" href={`/projects/${project.slug}`} onClick={(event) => {
+                      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+                      window.history.replaceState(window.history.state, "", "/?section=projects");
+                    }}>Details <span aria-hidden="true">→</span></Link>
                   </div>
                 </div>
                 {target ? <a className="project-overview-link" href={target} target="_blank" rel="noreferrer" aria-label={`${project.link ? "View live website" : "View GitHub repository"} for ${project.name}`}>{overview}</a> : <div className="project-overview-link is-unavailable">{overview}</div>}
