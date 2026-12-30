@@ -5,7 +5,7 @@ A portfolio website with a pixel name animation and pinned sections for explorin
 ## Features
 
 - Pixel name animation that scatters on scroll
-- Pinned stages with dot navigation and slash commands
+- Pinned stages with dot navigation
 - About, Experience, Skills, Projects, and Contact sections
 - Read-only project showcase and experience timeline
 - Contact form with server-side validation and rate limiting

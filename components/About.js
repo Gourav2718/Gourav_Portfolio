@@ -15,8 +15,12 @@ export default function About() {
         </div>
         <div className="about-education">
           <h3>EDUCATION</h3>
-          <p>Computer Engineering</p>
-          <span>2026</span>
+          <div className="about-education-rows">
+            <span className="education-college">Trinity Academy of Engineering, Pune</span>
+            <span className="education-value">2026</span>
+            <span>Computer Engineering</span>
+            <span className="education-value">8.34 / 10 CGPA</span>
+          </div>
         </div>
       </div>
     </section>

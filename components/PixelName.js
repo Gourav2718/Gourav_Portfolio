@@ -69,7 +69,7 @@ export default function PixelName() {
         y: Math.random() * height,
         driftX: (Math.random() - 0.5) * 2,
         driftY: (Math.random() - 0.5) * 2,
-        size: mobile ? 1.5 : 1.8,
+        size: mobile ? 2.1 : 2.6,
       }));
       introStart = performance.now();
       draw();

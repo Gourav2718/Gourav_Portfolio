@@ -77,7 +77,6 @@ export default function PinnedPortfolio() {
       window.dispatchEvent(new CustomEvent("portfolio-stage-progress", { detail: { progress } }));
     };
     const onWheel = (event) => {
-      if (event.target.closest?.(".palette-backdrop, .chat-panel")) return;
       if (Math.abs(event.deltaY) < 12) return;
       const innerScroller = event.target.closest?.(".projects-scroll, .experience-scroll, .about-content-card");
       if (innerScroller && innerScroller.scrollHeight > innerScroller.clientHeight + 1) {
